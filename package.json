@@ -1,0 +1,30 @@
+{
+  "name": "gif-to-pdf-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Zero-dependency Node.js CLI to audit GIF87a/GIF89a files before PDF conversion: counts animation frames, dimensions, NETSCAPE2.0 loops, delays, and hidden comment extensions.",
+  "bin": {
+    "gif-to-pdf-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "gif-to-pdf",
+    "gif89a",
+    "gif-audit",
+    "animation-frames",
+    "metadata-audit",
+    "cli",
+    "zero-dependency"
+  ],
+  "homepage": "https://www.pdffields.com/gif-to-pdf",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/gif-to-pdf-audit.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
